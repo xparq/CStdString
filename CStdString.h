@@ -3240,6 +3240,7 @@ public:
 			nChars			+= ((nTry+1) * FMT_BLOCK_SIZE);
 //!!alloca is unavailable/problematic in many environments:
 //!!			pBuf			= reinterpret_cast<CT*>(_alloca(sizeof(CT)*nChars));
+			if (pBuf) free(pBuf);
 			pBuf			= reinterpret_cast<CT*>(malloc(sizeof(CT)*nChars));
 			if (!pBuf) throw(std::bad_alloc());
 			nUsed			= ssvsprintf(pBuf, nChars-1, szFormat, argList);
