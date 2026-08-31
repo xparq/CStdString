@@ -1,3 +1,5 @@
+
+
 # CStdString
 Joe O'Leary's excellent (20-year-old...) drop-in replacement for MFC's CString, facelifted for contemporary C++.
 
@@ -22,7 +24,7 @@ Just copy `CStdString.h` to a suitable place in your project, and:
   both with and without `UNICODE` (and `_UNICODE`), both for `c++14` and `c++17`, even `c++latest`
   (c++20 preview), with/without debug, and with/wo. SS_NO_LOCALE. Compiles cleanly with `-W4`.
 
-* GCC support has also been restored: my 9.1.0 (MSYS2) compiles cleanly with `-Wall -pedantic -Wextra`
+* GCC support has also been restored: my 9.1.0 (MSYS2) compiles cleanly with `-Wall -pedantic -Wextra -Wno-unused-value`
   in all the same cases as MSVC. (No other GCC setup was tested yet!)
 
 * It has been successfully integrated into [my fork of Notepad++](https://github.com/lunakid/notepad-plusplus-gilded),
